@@ -11,6 +11,7 @@ A 3D seating planner for the IMPACTs lab (3rd floor, rooms F340 to F343), KAIST 
   - at most one KORAIL student per cluster
   - Korean:international aims for 2:2, with up to two 3:1 clusters and never 4:0 or 0:4
 - **Moves** tab: who moved where after a shuffle.
+- Everyday life: people work, visit labmates for a chat at their desk or in the corridor, fetch water from the pantry, stretch, nap, snack, chat with their neighbour, and leave or arrive (View → Activity).
 - Lighting follows Korea time automatically (View → Light → Auto (KST)).
 - Christmas decorations for the season.
 
